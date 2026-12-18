@@ -32,7 +32,7 @@ Built to solve real-world challenges in performance, security, and data manageme
 > 💡 **Note:** You can test the live endpoints directly using the Bearer Token!
 <div align="center">
   
-  ![Swagger Screenshot](./swagger.png)
+  
   
 </div>
 
